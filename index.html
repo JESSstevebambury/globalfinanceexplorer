@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Finance Explorer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">Secondary Economics Learning App</p>
+      <h1>Global Finance Explorer</h1>
+      <p class="hero__text">
+        Learn how money moves around the world, why exchange rates change, and how banks,
+        governments, and global organisations shape the financial system.
+      </p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#journey">Start Learning</a>
+        <a class="button button--ghost" href="#quiz">Take the Quiz</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--intro">
+      <div class="section__heading">
+        <p class="section__tag">What You’ll Learn</p>
+        <h2>Big ideas made simpler</h2>
+      </div>
+      <div class="grid grid--3">
+        <article class="card">
+          <h3>Money Flow</h3>
+          <p>See how households, businesses, banks, and governments are connected.</p>
+        </article>
+        <article class="card">
+          <h3>Global Links</h3>
+          <p>Understand trade, exchange rates, and why countries depend on one another.</p>
+        </article>
+        <article class="card">
+          <h3>Real Decisions</h3>
+          <p>Test your understanding with scenarios and a quiz at the end.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="journey" class="section">
+      <div class="section__heading">
+        <p class="section__tag">Step 1</p>
+        <h2>Who are the main players?</h2>
+        <p>
+          The global financial system is a network of people and organisations that save, borrow,
+          lend, invest, and regulate money.
+        </p>
+      </div>
+      <div class="grid grid--4">
+        <article class="card card--accent">
+          <h3>Households</h3>
+          <p>Earn wages, spend money, save in banks, and borrow for homes or education.</p>
+        </article>
+        <article class="card card--accent">
+          <h3>Businesses</h3>
+          <p>Sell goods and services, pay workers, invest, and sometimes borrow to grow.</p>
+        </article>
+        <article class="card card--accent">
+          <h3>Banks</h3>
+          <p>Keep deposits safe, make loans, and help money move between people and firms.</p>
+        </article>
+        <article class="card card--accent">
+          <h3>Governments</h3>
+          <p>Collect taxes, spend on services, borrow through bonds, and make rules.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="section__heading">
+        <p class="section__tag">Step 2</p>
+        <h2>Follow the money</h2>
+        <p>Tap each stage to see how money travels through the system.</p>
+      </div>
+      <div class="flowchart" id="flowchart">
+        <button class="flowchart__step is-active" data-flow="0">1. Income</button>
+        <button class="flowchart__step" data-flow="1">2. Saving</button>
+        <button class="flowchart__step" data-flow="2">3. Lending</button>
+        <button class="flowchart__step" data-flow="3">4. Investment</button>
+        <button class="flowchart__step" data-flow="4">5. Trade</button>
+      </div>
+      <article class="card card--panel" id="flow-panel">
+        <h3>Income</h3>
+        <p>
+          People earn income from jobs or businesses. This money can be spent, saved, taxed, or invested.
+        </p>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section__heading">
+        <p class="section__tag">Step 3</p>
+        <h2>National vs global finance</h2>
+        <p>Some money activities happen inside one country. Others connect the whole world.</p>
+      </div>
+      <div class="compare">
+        <article class="card">
+          <h3>Inside a country</h3>
+          <ul class="checklist">
+            <li>People deposit money in local banks</li>
+            <li>Governments collect taxes and spend on services</li>
+            <li>Central banks influence interest rates</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Across countries</h3>
+          <ul class="checklist">
+            <li>Businesses buy and sell in global markets</li>
+            <li>Investors move money between countries</li>
+            <li>Currencies are exchanged every day</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__heading">
+        <p class="section__tag">Step 4</p>
+        <h2>Explore key terms</h2>
+        <p>Choose a term to reveal a quick explanation.</p>
+      </div>
+      <div class="glossary" id="glossary"></div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="section__heading">
+        <p class="section__tag">Step 5</p>
+        <h2>Why exchange rates matter</h2>
+        <p>Use the slider to see what happens when a currency becomes stronger or weaker.</p>
+      </div>
+      <div class="simulator card">
+        <label for="rateRange">Currency strength</label>
+        <input id="rateRange" type="range" min="0" max="2" step="1" value="1" />
+        <div class="simulator__display">
+          <div>
+            <p class="simulator__label">Scenario</p>
+            <h3 id="rateTitle">Balanced currency</h3>
+          </div>
+          <p id="rateText">
+            Imports and exports are not strongly affected by exchange rate changes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__heading">
+        <p class="section__tag">Step 6</p>
+        <h2>Global organisations</h2>
+        <p>These groups try to support stability, development, and cooperation.</p>
+      </div>
+      <div class="grid grid--3">
+        <article class="card">
+          <h3>IMF</h3>
+          <p>The International Monetary Fund supports countries facing financial problems.</p>
+        </article>
+        <article class="card">
+          <h3>World Bank</h3>
+          <p>Helps fund long-term development projects such as infrastructure and education.</p>
+        </article>
+        <article class="card">
+          <h3>Central Banks</h3>
+          <p>Each country’s central bank helps control inflation and support financial stability.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="section__heading">
+        <p class="section__tag">Practice</p>
+        <h2>Scenario challenge</h2>
+        <p>Pick the best answer to each real-world style question.</p>
+      </div>
+      <div class="scenario-grid" id="scenario-grid"></div>
+    </section>
+
+    <section id="quiz" class="section">
+      <div class="section__heading">
+        <p class="section__tag">Final Check</p>
+        <h2>Quick quiz</h2>
+        <p>Answer five questions and see how much you remember.</p>
+      </div>
+      <form id="quiz-form" class="quiz"></form>
+      <div class="quiz__actions">
+        <button class="button button--primary" id="submit-quiz" type="button">Mark My Quiz</button>
+        <button class="button button--ghost" id="reset-quiz" type="button">Reset</button>
+      </div>
+      <article class="card card--panel quiz__result" id="quiz-result" aria-live="polite">
+        <h3>Your result will appear here</h3>
+        <p>Try the quiz when you’re ready.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built to support secondary students learning economics, business, and global citizenship.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
